@@ -3,7 +3,7 @@ module github.com/riddopic/bitget-golang-api
 go 1.19
 
 require (
-	github.com/gorilla/websocket v1.4.2
+	github.com/gorilla/websocket v1.5.3
 	github.com/robfig/cron v1.2.0
 	go.uber.org/zap v1.19.1
 )
